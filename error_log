@@ -1,0 +1,2 @@
+[12-Jul-2025 05:28:30 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'anubillm_root'@'localhost' to database 'anubillm_billing' in /home/anubillm/demo.anubill.my.id/config/config_database.php on line 8
+[12-Jul-2025 05:28:30 Asia/Jakarta] PHP Warning:  mysqli::set_charset(): Couldn't fetch mysqli in /home/anubillm/demo.anubill.my.id/config/config_database.php on line 9
